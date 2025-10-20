@@ -18,7 +18,7 @@ function WeatherCards({ city, windSpeed, day, condition, icon ,dgree, delay}) {
   }
 
   return (
-    <div className='relative w-70 lg:w-90 h-100 bg-gradient-to-r from-[var(--gray-cyan-dark)]/20 to-[var(--gray-cyan)]/30 flex justify-start items-end p-5 md:p-12 rounded-4xl' data-aos="fade-up" data-aos-delay={delay}>
+    <div className='relative w-65 lg:w-90 h-100 bg-gradient-to-r from-[var(--gray-cyan-dark)]/20 to-[var(--gray-cyan)]/30 flex justify-start items-end p-5 md:p-12 rounded-4xl' data-aos="fade-up" data-aos-delay={delay}>
       <img
         src={icon}
         alt={`${condition} icon`}
